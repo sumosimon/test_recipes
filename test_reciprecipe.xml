@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<recipeml version="0.5">
+  <recipe>
+    <head>
+      <title>test reciprecipe</title>
+      <version>0</version>
+    </head>
+    <ingredients>
+      <ing>
+        <amt>
+          <qty>4</qty>
+          <unit>kg</unit>
+        </amt>
+        <item>test flour</item>
+      </ing>
+      <ing>
+        <amt>
+          <qty>11</qty>
+          <unit>g</unit>
+        </amt>
+        <item>smör</item>
+      </ing>
+    </ingredients>
+    <directions>
+      <step>öppna smöret</step>
+      <step>skaka</step>
+    </directions>
+  </recipe>
+</recipeml>
