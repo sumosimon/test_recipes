@@ -3,16 +3,9 @@
   <recipe>
     <head>
       <title>test reciprecipe</title>
-      <version>1</version>
+      <version>2</version>
     </head>
     <ingredients>
-      <ing>
-        <amt>
-          <qty>4</qty>
-          <unit>kg</unit>
-        </amt>
-        <item>test flour</item>
-      </ing>
       <ing>
         <amt>
           <qty>11</qty>
@@ -27,11 +20,19 @@
         </amt>
         <item>valnötter</item>
       </ing>
+      <ing>
+        <amt>
+          <qty>4</qty>
+          <unit>kg</unit>
+        </amt>
+        <item>mjöl</item>
+      </ing>
     </ingredients>
     <directions>
       <step>öppna smöret</step>
       <step>skaka</step>
       <step>hacka valnötter och strö dem överst</step>
+      <step>tillsätt mjöl</step>
     </directions>
   </recipe>
 </recipeml>
