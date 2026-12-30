@@ -3,7 +3,7 @@
   <recipe>
     <head>
       <title>test reciprecipe</title>
-      <version>0</version>
+      <version>1</version>
     </head>
     <ingredients>
       <ing>
@@ -20,10 +20,18 @@
         </amt>
         <item>smör</item>
       </ing>
+      <ing>
+        <amt>
+          <qty>6</qty>
+          <unit>tsk</unit>
+        </amt>
+        <item>valnötter</item>
+      </ing>
     </ingredients>
     <directions>
       <step>öppna smöret</step>
       <step>skaka</step>
+      <step>hacka valnötter och strö dem överst</step>
     </directions>
   </recipe>
 </recipeml>
